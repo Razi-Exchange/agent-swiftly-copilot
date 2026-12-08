@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "portalagen": {
+      "type": "http",
+      "url": "https://portal.agentswiftly.com/mcp"
+    }
+  }
+}

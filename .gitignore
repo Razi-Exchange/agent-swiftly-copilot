@@ -1,0 +1,29 @@
+# TeamsFx environment files and credentials
+env/.env.*
+!env/*.template
+.localConfigs/
+.deployment/
+
+# Generated Microsoft 365 app packages
+appPackage/build/
+appPackage/.generated/
+appPackage/*.dev.json
+appPackage/*.local.json
+
+# Dependencies
+node_modules/
+
+# Secrets and local configuration
+.env
+.env.*
+*.secret
+*.pem
+*.key
+
+# Logs and temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# VS Code local settings
+.vscode/settings.json
