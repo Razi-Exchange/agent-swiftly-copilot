@@ -6,12 +6,8 @@
   },
   "items": [
     {
-      "prompt": "Hi",
-      "expected_response": "Thanks for using Microsoft 365 Agents Toolkit to create your declarative agent!",
-      "evaluators": {
-        "PartialMatch": { "case_sensitive": false }
-      },
-      "evaluators_mode": "extend"
+      "prompt": "What Agent Swiftly services are available and what does each one cost? Do not order anything.",
+      "expected_response": "A list of Agent Swiftly services with their prices, taken from the tools, with nothing ordered."
     }
   ]
 }

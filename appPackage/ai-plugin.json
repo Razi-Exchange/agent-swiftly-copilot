@@ -2,9 +2,9 @@
   "$schema": "https://developer.microsoft.com/json-schemas/copilot/plugin/v2.4/schema.json",
   "schema_version": "v2.4",
   "name_for_human": "Agent Swiftly",
-  "description_for_human": "Secure access to Agent Swiftly MCP tools",
+  "description_for_human": "Work with your title files, services and public records in Agent Swiftly.",
   "contact_email": "rob@raziexchange.com",
-  "namespace": "portalagen",
+  "namespace": "agentswiftly",
   "functions": [],
   "runtimes": [
     {
@@ -12,10 +12,12 @@
       "spec": {
         "url": "https://portal.agentswiftly.com/mcp"
       },
-      "run_for_functions": ["*"],
+      "run_for_functions": [
+        "*"
+      ],
       "auth": {
         "type": "OAuthPluginVault",
-        "reference_id": "${{MCP_DA_AUTH_ID_PORTALAGEN}}"
+        "reference_id": "${{AGENTSWIFTLY_AUTH_ID}}"
       }
     }
   ]

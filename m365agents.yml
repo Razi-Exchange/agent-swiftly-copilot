@@ -18,7 +18,7 @@ provision:
       teamsAppId: TEAMS_APP_ID
   - uses: dcr/register
     with:
-      name: portalagen
+      name: agentswiftly
       appId: ${{TEAMS_APP_ID}}
       applicableToApps: AnyApp
       targetAudience: HomeTenant
@@ -26,7 +26,7 @@ provision:
       targetUrlsShouldStartWith:
         - https://portal.agentswiftly.com/mcp
     writeToEnvironmentFile:
-      configurationId: MCP_DA_AUTH_ID_PORTALAGEN
+      configurationId: AGENTSWIFTLY_AUTH_ID
 
   # Build app package with latest env value
   - uses: teamsApp/zipAppPackage
@@ -91,4 +91,4 @@ publish:
     writeToEnvironmentFile:
       titleId: M365_PUBLISHED_TITLE_ID
       appId: M365_PUBLISHED_APP_ID
-projectId: 335265de-a127-4d6e-80f7-df11891017f5
+projectId: db17ba1b-5ad5-424d-99bc-34dc2faea084

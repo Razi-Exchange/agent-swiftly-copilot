@@ -1,6 +1,5 @@
 # TeamsFx environment files and credentials
 env/.env.*
-!env/*.template
 .localConfigs/
 .deployment/
 
@@ -27,3 +26,5 @@ Thumbs.db
 
 # VS Code local settings
 .vscode/settings.json
+# Keep the settings template
+!env/*.template
